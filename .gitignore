@@ -1,0 +1,17 @@
+# Binaries
+/pomodoro
+
+# Database and locks (though they are in ~/.pomodoro-tui, let's keep it safe)
+*.db
+*.lock
+
+# Build files
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# IDEs
+.vscode/
+.idea/
